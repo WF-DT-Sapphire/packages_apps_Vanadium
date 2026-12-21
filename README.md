@@ -24,8 +24,3 @@ add_to_device_mk TrichromeWebView
 ```
 
 `TrichromeWebView/Chrome` já puxam `VanadiumConfig`, `VanadiumOverlay` e o sysconfig como dependências.
-
-### Uso alternativo (sem DT)
-```bash
-bash setup.sh --target-mk /caminho/fora-da-dt/produto.mk
-```
