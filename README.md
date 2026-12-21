@@ -2,7 +2,7 @@
 
 Vanadium (GrapheneOS) prebuilt para ROMs AOSP/Lineage (arm64), download on demand.
 
-Seguindo o padrão do `packages_apps_Titanium`: os APKs **não** ficam versionados. O `download.sh` baixa os APKs sob demanda usando a ref em `version.env`.
+Os APKs **não** ficam versionados. O `download.sh` baixa os APKs sob demanda usando a ref em `version.env`.
 
 | Arquivo | Função |
 |---|---|
@@ -14,7 +14,7 @@ Seguindo o padrão do `packages_apps_Titanium`: os APKs **não** ficam versionad
 | `overlay/` | RRO (`VanadiumOverlay`) que define Vanadium como WebView/provider e browser padrão |
 | `.gitattributes` | marca `*.apk` como binário |
 
-### Uso (estilo Titanium)
+### Uso
 ```bash
 clone_repo "https://github.com/WF-DT-Sapphire/packages_apps_Vanadium.git" "main" "packages/apps/Vanadium"
 bash packages/apps/Vanadium/download.sh
