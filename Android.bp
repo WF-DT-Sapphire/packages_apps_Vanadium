@@ -1,0 +1,46 @@
+android_app_import {
+    name: "TrichromeChrome",
+    apk: "VanadiumBrowser.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    overrides: ["Browser2", "Jelly"],
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "com.android.extensions.xr",
+        "android.ext.adservices",
+        "androidx.window.sidecar",
+    ],
+    required: [
+        "VanadiumConfig",
+    ],
+}
+
+android_app_import {
+    name: "TrichromeWebView",
+    apk: "VanadiumWebView.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    optional_uses_libs: [
+        "android.test.base",
+        "androidx.window.extensions",
+        "android.ext.adservices",
+    ],
+    required: [
+        "libwebviewchromium_loader",
+        "libwebviewchromium_plat_support",
+        "VanadiumConfig",
+    ],
+}
+
+android_app_import {
+    name: "VanadiumConfig",
+    apk: "VanadiumConfig.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}

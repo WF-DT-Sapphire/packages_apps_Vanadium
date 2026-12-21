@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<webviewproviders>
+    <!-- Vanadium como provedor padrão de WebView -->
+    <webviewprovider description="Vanadium" packageName="app.vanadium.webview" availableByDefault="true">
+    </webviewprovider>
+</webviewproviders>
