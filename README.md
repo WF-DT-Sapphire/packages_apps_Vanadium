@@ -1,6 +1,6 @@
 ### packages_apps_Vanadium
 
-Vanadium (GrapheneOS) prebuilt para ROMs AOSP/Lineage (arm64) — download on demand.
+Vanadium (GrapheneOS) prebuilt para ROMs AOSP/Lineage (arm64), download on demand.
 
 Seguindo o padrão do `packages_apps_Titanium`: os APKs **não** ficam versionados. O `download.sh` baixa os APKs sob demanda usando a ref em `version.env`.
 
