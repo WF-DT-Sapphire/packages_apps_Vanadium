@@ -8,7 +8,8 @@ source "$DIR/version.env"
 
 fetch() {
     local name="$1" url="$2" sha="$3"
-    local apk="$DIR/$name" tmp="$apk.tmp"
+    local apk="$DIR/$name"
+    local tmp="$apk.tmp"
 
     check_sha() {
         [[ -n "${sha:-}" && -s "$1" && "$(sha256sum "$1" | awk '{print $1}')" == "$sha" ]]
