@@ -1,5 +1,6 @@
 android_app_import {
     name: "TrichromeChrome",
+    enforce_uses_libs: false,
     apk: "VanadiumBrowser.apk",
     presigned: true,
     preprocessed: true,
@@ -19,6 +20,7 @@ android_app_import {
 
 android_app_import {
     name: "TrichromeWebView",
+    enforce_uses_libs: false,
     apk: "VanadiumWebView.apk",
     presigned: true,
     preprocessed: true,
