@@ -13,6 +13,8 @@ android_app_import {
     ],
     required: [
         "VanadiumConfig",
+        "VanadiumOverlay",
+        "preinstalled-packages-vanadium.xml",
     ],
 }
 
@@ -31,6 +33,8 @@ android_app_import {
         "libwebviewchromium_loader",
         "libwebviewchromium_plat_support",
         "VanadiumConfig",
+        "VanadiumOverlay",
+        "preinstalled-packages-vanadium.xml",
     ],
 }
 
@@ -43,4 +47,11 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-vanadium.xml",
+    src: "sysconfig/preinstalled-packages-vanadium.xml",
+    product_specific: true,
+    sub_dir: "sysconfig",
 }
