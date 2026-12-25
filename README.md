@@ -13,14 +13,3 @@ Os APKs **não** ficam versionados. O `download.sh` baixa os APKs sob demanda us
 | `Android.bp` | módulos `TrichromeChrome`, `TrichromeWebView`, `VanadiumConfig`, sysconfig |
 | `overlay/` | RRO (`VanadiumOverlay`) que define Vanadium como WebView/provider e browser padrão |
 | `.gitattributes` | marca `*.apk` como binário |
-
-### Uso
-```bash
-clone_repo "https://github.com/WF-DT-Sapphire/packages_apps_Vanadium.git" "main" "packages/apps/Vanadium"
-bash packages/apps/Vanadium/download.sh
-
-add_to_device_mk TrichromeChrome
-add_to_device_mk TrichromeWebView
-```
-
-`TrichromeWebView/Chrome` já puxam `VanadiumConfig`, `VanadiumOverlay` e o sysconfig como dependências.
